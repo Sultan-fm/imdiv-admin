@@ -1,0 +1,12 @@
+{
+  "updated": "2026-06-19",
+  "items": [
+    {
+      "id": "1",
+      "title": "Welcome",
+      "body": "Announcements now update live without a redeploy.",
+      "date": "2026-06-19",
+      "pinned": false
+    }
+  ]
+}
